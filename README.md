@@ -6,7 +6,7 @@
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![License](https://img.shields.io/badge/license-MIT-00D4C8.svg)
+![License](https://img.shields.io/badge/license-AGPLv3%20%2B%20Commercial-00D4C8.svg)
 
 </div>
 
@@ -41,11 +41,15 @@ exports the finished layout as a PNG, animated GIF, or MP4 loop for use as a bro
 | UI components | shadcn/ui (Radix primitives) + Tailwind CSS |
 | Forms/validation | react-hook-form + zod |
 
+## Screenshots
+
+_Screenshots coming soon._
+
 ## Quick Start
 
 ```bash
-git clone https://github.com/TheBooleanJulian/ai-benchmark
-cd ai-benchmark/app
+git clone https://github.com/TheBooleanJulian/stream-overlay-studio
+cd stream-overlay-studio/app
 npm install
 npm run dev
 ```
@@ -55,7 +59,7 @@ Other scripts (run from `app/`): `npm run build`, `npm run lint`, `npm run previ
 ## Project Structure
 
 ```
-ai-benchmark/
+stream-overlay-studio/
 |-- LICENSE
 `-- app/
     `-- src/
@@ -76,6 +80,18 @@ ai-benchmark/
 - [x] Theme templates
 - [x] PNG/GIF/MP4 export
 - [ ] Widget presets beyond the current 11 types
+
+## Changelog
+
+- **2026-07-18** — Named the app StreamOverlay Studio; cleaned up docs and merged LICENSE
+- **2026-07-18** — Initial release: canvas editor, theme templates, PNG/GIF/MP4 export
+
+## License
+
+This project is dual licensed.
+
+- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 
 ---
 
