@@ -45,7 +45,7 @@ exports the finished layout as a PNG, animated GIF, or MP4 loop for use as a bro
 
 ## Screenshots
 
-_Screenshots coming soon._
+![Editor with the Techy Dark theme placed on the canvas and the theme list](docs/screenshots/editor.png)
 
 ## Quick Start
 
