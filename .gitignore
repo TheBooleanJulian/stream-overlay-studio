@@ -1,0 +1,20 @@
+# Seeded by thebooleanjulian-brand (only written when a repo has no .gitignore).
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Local tool state (Claude Code allowlists can hold secrets; Wrangler caches)
+.claude/
+.wrangler/
+
+# Node
+node_modules/
+dist/
+.next/
+.vite/
+npm-debug.log*
